@@ -1,0 +1,57 @@
+{
+  "name": "Patel Portfolio AI",
+  "short_name": "Patel AI",
+  "description": "Build your AI-powered portfolio with analytics, visitor tracking, and intelligent content generation.",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0e14",
+  "theme_color": "#0ea5e9",
+  "categories": ["productivity", "business", "developer"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "url": "/dashboard",
+      "description": "View your portfolio dashboard"
+    },
+    {
+      "name": "Analytics",
+      "url": "/dashboard/analytics",
+      "description": "View portfolio analytics"
+    },
+    {
+      "name": "AI Assistant",
+      "url": "/dashboard/builder",
+      "description": "Open AI portfolio builder"
+    }
+  ],
+  "screenshots": [],
+  "id": "/?source=pwa"
+}
